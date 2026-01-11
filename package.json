@@ -1,0 +1,29 @@
+{
+  "name": "mock-draft-tool",
+  "version": "1.0.0",
+  "description": "Comprehensive fantasy football mock draft tool with league integration",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev --workspace=@mock-draft/server",
+    "dev:client": "npm run dev --workspace=@mock-draft/client",
+    "build": "npm run build --workspaces",
+    "start": "npm run start --workspace=@mock-draft/server",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "npm run typecheck --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.5",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

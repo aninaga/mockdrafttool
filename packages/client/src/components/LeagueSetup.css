@@ -1,0 +1,197 @@
+.league-setup {
+  padding: var(--spacing-xl) 0;
+  max-width: 800px;
+}
+
+.setup-card {
+  padding: var(--spacing-xl);
+}
+
+.setup-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.setup-description {
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.setup-description strong {
+  color: var(--color-primary);
+}
+
+.league-form {
+  margin-bottom: var(--spacing-lg);
+}
+
+.input-group {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.input-group .input {
+  flex: 1;
+}
+
+.setup-error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  color: var(--color-danger);
+  margin-bottom: var(--spacing-lg);
+}
+
+.league-info {
+  border-top: 1px solid var(--border-color);
+  padding-top: var(--spacing-lg);
+}
+
+.league-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-md);
+}
+
+.league-header h3 {
+  font-size: 1.25rem;
+}
+
+.league-format {
+  background: var(--bg-tertiary);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.league-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.detail-item {
+  background: var(--bg-tertiary);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.detail-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.detail-value {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.team-select,
+.speed-select {
+  margin-bottom: var(--spacing-lg);
+}
+
+.team-select label,
+.speed-select label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: var(--spacing-sm);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--spacing-sm);
+}
+
+.team-option {
+  display: flex;
+  flex-direction: column;
+  padding: var(--spacing-md);
+  background: var(--bg-tertiary);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.team-option:hover {
+  border-color: var(--border-color);
+}
+
+.team-option.selected {
+  border-color: var(--color-primary);
+  background: rgba(79, 70, 229, 0.1);
+}
+
+.team-name {
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.team-slot {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.speed-options {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.speed-option {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--bg-tertiary);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.speed-option:hover {
+  border-color: var(--border-color);
+}
+
+.speed-option.selected {
+  border-color: var(--color-primary);
+  background: rgba(79, 70, 229, 0.1);
+}
+
+.speed-description {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.start-button {
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .league-details {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .speed-options {
+    flex-wrap: wrap;
+  }
+
+  .speed-option {
+    flex: 1 1 45%;
+  }
+}
